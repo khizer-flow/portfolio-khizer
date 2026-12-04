@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://khizer-flow.github.io/portfolio-khizer/sitemap.xml
+Sitemap: https://khizer.is-a.dev/sitemap.xml
