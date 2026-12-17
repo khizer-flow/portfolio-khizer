@@ -8,9 +8,9 @@
   <!-- ── Primary SEO ──────────────────────────────────────────── -->
   <title>Khizer Jahangir Khan — Software Engineer, ML Researcher &amp; Founder of WebSync</title>
   <meta name="description"
-    content="Khizer Jahangir Khan is a Software Engineer, ML Researcher, and Founder of WebSync — building custom full-stack web applications, high-conversion Shopify/WooCommerce architectures, and autonomous AI workflows globally." />
+    content="Khizer Jahangir Khan is a Software Engineer, ML Researcher, and Founder of WebSync — researching smart contract security and spatio-temporal GNNs, and building custom full-stack web apps, e-commerce architectures, and AI automation systems globally." />
   <meta name="keywords"
-    content="Khizer Jahangir Khan, Software Engineer, ML Researcher, WebSync, Next.js, React, Node.js, Shopify Liquid, WooCommerce, Python, PyTorch Geometric, Graph Neural Networks, Solidity, Abbottabad, Pakistan" />
+    content="Khizer Jahangir Khan, Software Engineer, ML Researcher, WebSync, Next.js, React, Node.js, FastAPI, Flutter, Shopify Liquid, WooCommerce, Python, PyTorch, PyTorch Geometric, Scikit-Learn, SciPy, Kloppy, Graph Neural Networks, Solidity, Smart Contract Analysis, Abbottabad, Pakistan" />
   <meta name="author" content="Khizer Jahangir Khan" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <link rel="canonical" href="https://khizer.is-a.dev/" />
@@ -20,7 +20,7 @@
   <meta property="og:site_name" content="Khizer Jahangir Khan" />
   <meta property="og:title" content="Khizer Jahangir Khan — Software Engineer, ML Researcher &amp; Founder of WebSync" />
   <meta property="og:description"
-    content="Founder of WebSync. Building custom full-stack web apps, Shopify/WooCommerce stores, and autonomous AI workflows." />
+    content="Founder of WebSync &amp; ML Researcher in smart contract security and spatio-temporal GNNs. Building custom full-stack web apps, e-commerce stores, and AI automation systems." />
   <meta property="og:url" content="https://khizer.is-a.dev/" />
   <meta property="og:image" content="https://khizer.is-a.dev/og-image.png" />
   <meta property="og:image:width" content="1200" />
@@ -32,7 +32,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Khizer Jahangir Khan — Software Engineer, ML Researcher &amp; Founder of WebSync" />
   <meta name="twitter:description"
-    content="Founder of WebSync. Building custom full-stack web apps, high-conversion e-commerce architectures, and autonomous AI workflows." />
+    content="Founder of WebSync &amp; ML Researcher in smart contract security and spatio-temporal GNNs. Building custom full-stack web apps, e-commerce architectures, and AI workflows." />
   <meta name="twitter:image" content="https://khizer.is-a.dev/og-image.png" />
   <meta name="twitter:image:alt" content="Khizer Jahangir Khan portfolio" />
   <meta name="twitter:creator" content="@khizerjahangir" />
@@ -64,8 +64,8 @@
         "name": "Khizer Jahangir Khan",
         "url": "https://khizer.is-a.dev/",
         "image": "https://khizer.is-a.dev/og-image.png",
-        "jobTitle": "Software Engineer, ML Researcher & Founder of WebSync",
-        "description": "Software engineer, ML researcher, and founder of WebSync building custom full-stack web applications, high-conversion Shopify/WooCommerce architectures, and autonomous AI workflows.",
+        "jobTitle": "Lead Full-Stack & AI Systems Engineer (Founder), ML Researcher",
+        "description": "Software engineer, ML researcher, and founder of WebSync researching smart contract security and spatio-temporal graph neural networks while building 20+ production full-stack, mobile, and e-commerce systems.",
         "email": "khankhizerjahangir@gmail.com",
         "address": {
           "@type": "PostalAddress",
@@ -87,17 +87,19 @@
           }
         },
         "knowsAbout": [
-          "TypeScript", "JavaScript", "Python", "Next.js", "React", "Node.js",
-          "ASP.NET Core MVC", "Shopify Liquid", "WooCommerce", "WordPress",
-          "PyTorch Geometric", "Graph Neural Networks", "n8n", "Solidity",
-          "MongoDB", "Redis", "PostgreSQL", "Microsoft Azure", "WireGuard"
+          "TypeScript", "JavaScript", "Python", "C#", "Dart", "Solidity",
+          "Next.js", "React", "Node.js", "FastAPI", "Flutter", "ASP.NET Core MVC",
+          "Shopify Liquid", "WooCommerce", "WordPress",
+          "PyTorch", "PyTorch Geometric", "Scikit-Learn", "SciPy", "Kloppy",
+          "Spatio-Temporal Graph Neural Networks", "Smart Contract Analysis",
+          "n8n", "MongoDB", "Redis", "PostgreSQL", "Docker", "Microsoft Azure", "WireGuard"
         ],
         "founder": {
           "@type": "Organization",
           "name": "WebSync",
           "url": "https://thewebsync.vercel.app/",
           "foundingDate": "2025-12",
-          "description": "Independent software engineering studio delivering custom full-stack web apps, Shopify/WooCommerce stores, and AI/CRM automation systems."
+          "description": "Independent software engineering studio delivering multi-tenant SaaS analytics, custom Shopify/e-commerce automation, Flutter mobile apps, n8n workflows, and cloud/blockchain infrastructure."
         }
       },
       {
@@ -283,11 +285,28 @@
       line-height: 1.8;
       color: var(--ink);
       max-width: 620px;
-      margin-bottom: 22px;
+      margin-bottom: 12px;
     }
 
     .bio strong {
       font-weight: 500;
+    }
+
+    .research-interests {
+      font-size: 13px;
+      line-height: 1.7;
+      color: var(--muted);
+      max-width: 620px;
+      margin-bottom: 22px;
+    }
+
+    .research-interests span {
+      font-family: var(--mono);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--faint);
+      margin-right: 8px;
     }
 
     .nav-links {
@@ -762,9 +781,13 @@
 
       <p class="bio">
         Software engineer, ML researcher, and founder of <strong>WebSync</strong>. I build custom full-stack web
-        applications, high-conversion Shopify/WooCommerce architectures, and autonomous AI workflows—writing clean
-        custom code instead of relying on bloated templates. Final-year BS Computer Science student at COMSATS
-        University, FC Barcelona &times; Metrica Sports hackathon competitor, and shipping production software globally.
+        applications, high-conversion Shopify/WooCommerce architectures, and autonomous AI workflows—deploying
+        20+ production systems without bloated templates. BS Computer Science student at COMSATS University
+        (3.59 CGPA), FC Barcelona Innovation Hub hackathon competitor, and open-source contributor.
+      </p>
+
+      <p class="research-interests">
+        <span>Research</span> AI &amp; Software Security, Smart Contract Analysis, Spatio-Temporal Graph Neural Networks, Applied Machine Learning, Data Engineering
       </p>
 
       <ul class="nav-links">
@@ -795,27 +818,27 @@
       <div class="work-group" data-group="ai">
         <p class="group-title">AI, Machine Learning &amp; Competitive Research</p>
 
-        <article class="work-item" data-cat="ai" data-expandable="true" id="proj-barca">
+        <article class="work-item" data-cat="ai" data-expandable="true" id="proj-solidity">
           <div class="item-row">
             <span class="item-title">
-              <a href="https://github.com/khizer-flow/tacticalAI" target="_blank" rel="noopener noreferrer">FC Barcelona &times; Metrica Sports — &ldquo;More Than a Hack 2027&rdquo;</a>
+              <a href="https://github.com/khizer-flow" target="_blank" rel="noopener noreferrer">Machine Learning for Smart Contract Vulnerability Detection</a>
               <span class="item-hint">[+]</span>
             </span>
             <div class="item-right">
-              <span class="item-stack">Python, Kinematics<br>Spatial Analytics</span>
-              <span class="item-year">2026</span>
-              <a class="item-arrow" href="https://github.com/khizer-flow/tacticalAI" target="_blank" rel="noopener noreferrer" aria-label="Open FC Barcelona hackathon repository">↗</a>
+              <span class="item-stack">Python, Solidity<br>PyTorch, Scikit-Learn, SciPy</span>
+              <span class="item-year">Ongoing</span>
+              <a class="item-arrow" href="https://github.com/khizer-flow" target="_blank" rel="noopener noreferrer" aria-label="Open Smart Contract Vulnerability Detection on GitHub">↗</a>
             </div>
           </div>
-          <p class="item-desc">Engineered a deterministic kinematic state machine inferring frame-by-frame ball possession across 199,319 frames of raw FC Barcelona tracking data—achieving a 0.3556 official full-match spellF1 (+46% over the 0.2433 baseline) and 0.5818 on the public validation slice with zero training data.</p>
+          <p class="item-desc">Ongoing ML security research (supervised by Ms. Nighat Usman) harmonizing 47,398+ mainnet and benchmark Solidity contracts into 1,048 unified labeled records across 7 classes, auditing clone saturation and resolving 10 mechanistic Reentrancy subfamilies.</p>
           <div class="item-details">
             <ul>
-              <li>Engineered a high-throughput deterministic kinematic state machine across 199,319 frames of raw tracking data, bypassing opaque DL models to ensure 100% mathematical explainability.</li>
-              <li>Formulated directional velocity cosine similarity metrics and bidirectional touch-anchor bridging to maintain trajectory persistence across 41% missing ball occlusion gaps.</li>
-              <li>Achieved an official full-match spellF1 of 0.3556 (+46% over the 0.2433 tournament baseline) with zero training data, and 0.5818 on the public validation slice.</li>
+              <li>Harmonized <em>smartbugs-curated</em>, <em>SolidiFI-benchmark</em>, <em>CVE-Smart-Contracts</em>, and <em>smartbugs-wild</em> (47,398 mainnet contracts) across DASP-10 and SWC/CWE into 1,048 unified labeled records (7 classes) via a verified 100% lossless Solidity lexer (984 unique contracts).</li>
+              <li>Built a 14-metric, 6-paradigm similarity and clone-leakage audit across 82 Reentrancy contracts (3,321 pairs), exposing benchmark clone saturation (15 zero-distance curated pairs) and showing 71.0% (954/1,343) of SolidiFI injections rely on gas-capped <code>.send()</code>/<code>.transfer()</code>.</li>
+              <li>Isolated verified attack blocks (<em>n</em> = 31) from wrapper boilerplate to resolve <em>k</em> = 10 mechanistic Reentrancy subfamilies (Silhouette 0.539, Spearman &rho; &ge; 0.94); curating matched bug-free/patched controls for contrastive classification and EVM sandbox verification.</li>
             </ul>
             <div class="item-detail-links">
-              <a href="https://github.com/khizer-flow/tacticalAI" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+              <a href="https://github.com/khizer-flow" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
             </div>
           </div>
         </article>
@@ -823,20 +846,21 @@
         <article class="work-item" data-cat="ai" data-expandable="true" id="proj-tactical-fyp">
           <div class="item-row">
             <span class="item-title">
-              <a href="https://github.com/khizer-flow/Spatio-Temporal-AI" target="_blank" rel="noopener noreferrer">Tactical-AI Framework for Football (FYP)</a>
+              <a href="https://github.com/khizer-flow/Spatio-Temporal-AI" target="_blank" rel="noopener noreferrer">Tactical-AI Framework for Football (Spatio-Temporal GNNs)</a>
               <span class="item-hint">[+]</span>
             </span>
             <div class="item-right">
-              <span class="item-stack">Python, PyTorch Geometric<br>ST-GNN</span>
+              <span class="item-stack">PyTorch Geometric, Kloppy<br>FastAPI, Next.js</span>
               <span class="item-year">2026</span>
               <a class="item-arrow" href="https://github.com/khizer-flow/Spatio-Temporal-AI" target="_blank" rel="noopener noreferrer" aria-label="Open Tactical-AI Framework repository">↗</a>
             </div>
           </div>
-          <p class="item-desc">Counterfactual Spatio-Temporal Graph Neural Network modeling 10 Hz player tracking data to simulate tactical interventions and evaluate Expected Threat (xT).</p>
+          <p class="item-desc">Senior Capstone FYP (supervised by Dr. Fiaz Gul Khan) modeling 23 Metrica/SkillCorner matches (1.35M 10 Hz frames) as 23-node Voronoi pitch graphs for 10 s Expected Threat (xT) prediction (0.862 val ROC-AUC) and real-time counterfactual &ldquo;player ghosting.&rdquo;</p>
           <div class="item-details">
             <ul>
-              <li>Standardized Phase 1 DataOps pipeline across 23 matches (3 Metrica Sports + 20 SkillCorner) totaling 1,352,639 10 Hz Parquet frames.</li>
-              <li>Constructs dynamic player interaction graphs to evaluate off-ball positioning and counterfactual Expected Threat (xT) shifts.</li>
+              <li>Built a deterministic 10 Hz DataOps pipeline (43/43 tests, 91.8% coverage) standardizing 23 Metrica/SkillCorner matches (1.35M frames; 726k active) into 23-node Voronoi pitch graphs with &le; 0.513 m event alignment (fixing Metrica P2 offset from 53.82 m to 0.48 m).</li>
+              <li>Trained PyG GATv2 <em>SpatialGNN</em> (59k params) and GATv2+GRU <em>SpatioTemporalGNN</em> (91k params) on Kaggle T4 GPUs under match-level splits (15/4/4) for 10 s Expected Threat (xT), beating calibrated Markov, MLP, and HGB (0.844 val / 0.830 test ROC-AUC) with 0.862 val ROC-AUC, 0.228 PR-AUC, and +0.111 BSS.</li>
+              <li>Benchmarked real-time CPU inference at 2.86 ms (<em>SpatialGNN</em>) and 28.33 ms (<em>ST-GNN</em>) median latency (<em>p</em><sub>95</sub> &le; 38.85 ms vs. 200 ms target) to power an interactive causal counterfactual &ldquo;player ghosting&rdquo; intervention engine.</li>
             </ul>
             <div class="item-detail-links">
               <a href="https://github.com/khizer-flow/Spatio-Temporal-AI" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
@@ -844,26 +868,27 @@
           </div>
         </article>
 
-        <article class="work-item" data-cat="ai" data-expandable="true" id="proj-solidity">
+        <article class="work-item" data-cat="ai" data-expandable="true" id="proj-barca">
           <div class="item-row">
             <span class="item-title">
-              <a href="https://github.com/khizer-flow" target="_blank" rel="noopener noreferrer">Solidity Smart Contract Vulnerability Classification</a>
+              <a href="https://github.com/khizer-flow/tacticalAI" target="_blank" rel="noopener noreferrer">FC Barcelona Innovation Hub — &ldquo;More Than A Hack 2027&rdquo;</a>
               <span class="item-hint">[+]</span>
             </span>
             <div class="item-right">
-              <span class="item-stack">Python, Solidity<br>ML, Security</span>
-              <span class="item-year">2026</span>
-              <a class="item-arrow" href="https://github.com/khizer-flow" target="_blank" rel="noopener noreferrer" aria-label="Open Solidity vulnerability classification on GitHub">↗</a>
+              <span class="item-stack">Python, Kinematics<br>Spatial Analytics</span>
+              <span class="item-year">Nov 2026</span>
+              <a class="item-arrow" href="https://github.com/khizer-flow/tacticalAI" target="_blank" rel="noopener noreferrer" aria-label="Open FC Barcelona hackathon repository">↗</a>
             </div>
           </div>
-          <p class="item-desc">Multi-class ML vulnerability classification pipeline running sandboxed automated scanners across Ethereum smart contract benchmarks.</p>
+          <p class="item-desc">Engineered a deterministic kinematic state machine inferring frame-by-frame ball possession across 199,319 tracking frames—achieving a 0.3556 official full-match spellF1 (+46% over the 0.2433 tournament baseline) and 0.5818 on public validation with zero training data.</p>
           <div class="item-details">
             <ul>
-              <li>Evaluated across SmartBugs-Curated, SolidiFI-benchmark, SmartBugs-Wild, and CVE-Smart-Contracts datasets.</li>
-              <li>Combines static/symbolic feature extraction with automated scanner consensus modeling to reduce false positives.</li>
+              <li>Engineered a deterministic kinematic state machine inferring ball possession across 199,319 tracking frames, ensuring 100% mathematical explainability with zero training data.</li>
+              <li>Formulated velocity cosine similarity and bidirectional touch-anchor bridging to persist across 41% occlusion gaps.</li>
+              <li>Achieved an official full-match <em>spellF1</em> of 0.3556 (0.5818 public validation), outperforming the 0.2433 tournament baseline by 46%.</li>
             </ul>
             <div class="item-detail-links">
-              <a href="https://github.com/khizer-flow" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+              <a href="https://github.com/khizer-flow/tacticalAI" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
             </div>
           </div>
         </article>
@@ -1106,16 +1131,16 @@
               <span class="item-hint">[+]</span>
             </span>
             <div class="item-right">
-              <span class="item-stack">Python, Open Source<br>Packaging</span>
-              <span class="item-year">2026</span>
+              <span class="item-stack">Python, Package Metadata<br>Git, Unit Testing</span>
+              <span class="item-year">Nov 2026</span>
               <a class="item-arrow" href="https://github.com/khizer-flow" target="_blank" rel="noopener noreferrer" aria-label="Open wheelgap PR #291 on GitHub">↗</a>
             </div>
           </div>
-          <p class="item-desc">Authored and merged PR #291 (<code>fix/pinned-requires-python</code>, closing issue #283) fixing Python dependency resolution behavior in the <code>wheelgap</code> open-source tool.</p>
+          <p class="item-desc">Authored and merged upstream PR #291 (<code>fix/pinned-requires-python</code>, closing issue #283) enforcing per-file <code>Requires-Python</code> metadata checks on exact package pins in the <code>wheelgap</code> Python dependency resolution tool.</p>
           <div class="item-details">
             <ul>
-              <li>Resolved edge-case specifier handling for pinned <code>requires-python</code> constraints during wheel gap analysis.</li>
-              <li>Included unit tests covering boundary Python version pins and verified clean merge against upstream CI.</li>
+              <li>Enforced per-file <code>Requires-Python</code> metadata checks on exact package pins, resolving dependency-resolution edge cases during wheel gap analysis.</li>
+              <li>Verified against automated test suites covering boundary Python version pins and merged under maintainer code review.</li>
             </ul>
             <div class="item-detail-links">
               <a href="https://github.com/khizer-flow" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
@@ -1157,21 +1182,23 @@
       <div class="tl-item" id="exp-websync">
         <div class="tl-date">Dec 2025 – Present</div>
         <div>
-          <p class="tl-role">Founder &amp; Lead Full-Stack Developer</p>
+          <p class="tl-role">Lead Full-Stack &amp; AI Systems Engineer (Founder)</p>
           <p class="tl-org">WebSync</p>
-          <p class="tl-desc">Founded in December 2025 and revenue-generating since January 2026. Running an independent
-            software engineering studio delivering custom full-stack web apps, Shopify/WooCommerce stores, and AI/CRM
-            automation systems for US, UK, and international clients.</p>
+          <p class="tl-desc">Architected and deployed 20+ production systems (multi-tenant SaaS analytics, custom
+            Shopify/e-commerce automation, Flutter mobile apps) with custom n8n webhook engines and SQL/MongoDB schemas
+            for US, UK, and international clients. Engineered custom WireGuard VPN cloud routing infrastructure on
+            Microsoft Azure and authored decentralized BEP-20 smart contracts (Solidity) on the BNB Smart Chain (BSC).</p>
         </div>
       </div>
 
       <div class="tl-item" id="exp-zenith">
         <div class="tl-date">Aug – Nov 2025</div>
         <div>
-          <p class="tl-role">Front-End Web Development Intern</p>
+          <p class="tl-role">Front-End Software Engineering Intern</p>
           <p class="tl-org">ZenithCraft Ventures</p>
-          <p class="tl-desc">Built responsive custom interfaces, optimized frontend performance, and shipped production
-            web components.</p>
+          <p class="tl-desc">Engineered modular, state-driven user interfaces and reusable interactive UI component
+            libraries for production web apps, optimizing client-side performance and reducing DOM rendering
+            bottlenecks.</p>
         </div>
       </div>
     </section>
@@ -1181,12 +1208,12 @@
       <p class="label">Education</p>
 
       <div class="tl-item" id="edu-comsats">
-        <div class="tl-date">2023 – 2027</div>
+        <div class="tl-date">Sep 2023 – Jul 2027</div>
         <div>
-          <p class="tl-role">BS in Computer Science</p>
+          <p class="tl-role">Bachelor of Science in Computer Science (BSCS) &middot; CGPA: 3.59 / 4.00</p>
           <p class="tl-org">COMSATS University Islamabad — Abbottabad Campus</p>
-          <p class="tl-desc">Focus areas: Machine Learning, Graph Neural Networks, Database Systems, Software Security,
-            and Design &amp; Analysis of Algorithms.</p>
+          <p class="tl-desc">Expected July 2027. Core coursework: Machine Learning, Artificial Intelligence, Data
+            Science Fundamentals, Design &amp; Analysis of Algorithms, Advanced Database Systems, and Linear Algebra.</p>
         </div>
       </div>
     </section>
@@ -1197,20 +1224,20 @@
 
       <div class="stack-grid">
         <div class="stack-col">
-          <h4>Languages</h4>
-          <p>TypeScript, JavaScript (ES6+), Python, C#, PHP, Solidity, Dart, SQL</p>
+          <h4>Machine Learning &amp; Security</h4>
+          <p>Python, PyTorch, PyTorch Geometric (GNNs), Scikit-Learn, SciPy, Pandas, NumPy, Kloppy, Solidity, Static/Similarity Analysis, Spatio-Temporal Data Modeling</p>
         </div>
         <div class="stack-col">
-          <h4>Frameworks &amp; Web</h4>
-          <p>Next.js, React, Node.js, Express, FastAPI, ASP.NET Core MVC, Tailwind CSS, Three.js, GSAP, Flutter</p>
+          <h4>Full-Stack, Enterprise &amp; Mobile</h4>
+          <p>TypeScript, JavaScript (ES6+), C#, ASP.NET Core MVC, React.js, Next.js, Node.js, Express.js, FastAPI, Flutter &amp; Dart, HTML5/CSS3, Tailwind CSS, Three.js, GSAP</p>
         </div>
         <div class="stack-col">
           <h4>E-Commerce &amp; CMS</h4>
-          <p>Shopify (Liquid), WooCommerce, WordPress, Framer, Stripe</p>
+          <p>Shopify (Liquid), WooCommerce, WordPress, Framer, Stripe, HubSpot</p>
         </div>
         <div class="stack-col">
-          <h4>AI, Data &amp; Infrastructure</h4>
-          <p>PyTorch Geometric, n8n, HubSpot, Playwright, MongoDB, Redis, Supabase, PostgreSQL, Microsoft Azure, WireGuard, Vercel</p>
+          <h4>Data, Cloud &amp; Systems Infrastructure</h4>
+          <p>SQL, PostgreSQL, MongoDB, Redis, Supabase, Docker, Microsoft Azure, Linux Administration, WireGuard VPN Routing, Git/GitHub, Playwright, n8n Workflow Automation, Vercel</p>
         </div>
       </div>
     </section>
